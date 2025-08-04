@@ -1,0 +1,15 @@
+<!-- templates/admin/core/bill/change_list.html -->
+
+{% extends "admin/change_list.html" %}
+{% load i18n %}
+
+{% block object-tools-items %}
+  <li>
+    <a href="{% url 'admin:generate-monthly-bills' %}" class="addlink">
+      {% trans "Generate This Month's Bills" %}
+    </a>
+  </li>
+  {{ block.super }}
+{% endblock %}  
+
+
